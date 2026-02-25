@@ -1,8 +1,8 @@
-output "cluster-name"{
+output "cluster_name"{
     description="Name of cluster"
     value=aws_eks_cluster.example.name
 }
-output "cluster-endpoint" {
+output "cluster_endpoint" {
   description = "Cluster endpoint"
   value = aws_eks_cluster.example.endpoint
 }

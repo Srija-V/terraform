@@ -1,4 +1,4 @@
-output "vpc-id"{
+output "vpc_id"{
     description="Id of vpc"
     value=aws_vpc.main.id
 }

@@ -1,25 +1,12 @@
-output "vpc-id"{
+output "vpc_id"{
     description="Id of vpc"
-    value=aws_vpc.main.id
+    value=module.vpc.vpc_id
 }
-
-output "public_subnets"{
-    description="public subnets ids"
-    value = aws_subnet.public[*].id
-}
-
-output "private_subnets"{
-    description="private subnets ids"
-    value = aws_subnet.private[*].id
-}
-output "cluster-name"{
+output "cluster_name"{
     description="Name of cluster"
-    value=aws_eks_cluster.example.name
+    value=module.eks.cluster_name
 }
-output "cluster-endpoint" {
+output "cluster_endpoint" {
   description = "Cluster endpoint"
-  value = aws_eks_cluster.example.endpoint
-}
-output "node_group_names" {
-  value = keys(aws_eks_node_group.example)
+  value = module.eks.cluster_endpoint
 }
